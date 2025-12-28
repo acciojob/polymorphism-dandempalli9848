@@ -18,5 +18,4 @@ public class Main {
         System.out.println (p.product(2, 8, 5));
         System.out.println (p.product(2.6, 9.2));
     }
-
 }
